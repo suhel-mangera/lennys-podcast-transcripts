@@ -1,0 +1,20 @@
+{
+  "name": "disagreement-engine",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "pipeline"
+  ],
+  "scripts": {
+    "dev": "cd apps/web && bun run dev",
+    "build": "cd apps/web && bun run build",
+    "pipeline:sync": "cd pipeline && bun run src/cli.ts sync",
+    "pipeline:run": "cd pipeline && bun run src/cli.ts run",
+    "pipeline:status": "cd pipeline && bun run src/cli.ts status",
+    "db:types": "bunx supabase gen types typescript --project-id $SUPABASE_PROJECT_ID > apps/web/src/lib/types/database.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

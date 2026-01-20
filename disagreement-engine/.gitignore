@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+.svelte-kit/
+
+# Environment files (contain secrets)
+.env
+.env.*
+!.env.example
+
+# Lock files (optional - some teams commit these)
+#bun.lock
+#pnpm-lock.yaml
+#package-lock.json
+
+# Supabase local
+supabase/.temp/
+supabase/.branches/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+coverage/
+
+# Vercel
+.vercel/
